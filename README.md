@@ -12,7 +12,7 @@ This site serves as the main site for the PyTexas Foundation, hosting informatio
 - Community blog and updates
 - Various events throughout the state
     - Information about the PyTexas Conference can be found at `https://pytexas.org/YEAR` where the YEAR is the year of the conference you want information about. 
-        - Our upcoming conference information can be found at [https://pytexas.org/2026](https://pytexas.org/2026)
+        - Our upcoming conference information can be found at [https://pytexas.org/2027](https://pytexas.org/2027)
     - Information about the PyTexas Meetup and other local meetups can be found at [https://pytexas.org/meetup](https://pytexas.org/meetup)
 
 ## Tech Stack

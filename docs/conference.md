@@ -1,12 +1,15 @@
 ---
 summary: Learn more about the PyTexas Conference.
 date: 2024-05-12
-modified: 2026-09-29
+modified: 2026-12-16
 ---
 
 # The PyTexas Conference
 
 [PyTexas 2027 Conference Website](https://www.pytexas.org/2027){ .md-button .md-button--primary }
+[Purchase Early Bird Tickets](https://pretix.eu/pytexas/2027/){ .md-button }
+
+PyTexas 2027 will take place April 16 - 18, 2027 at the Austin Central Public Library in Austin, TX.
 
 ## About
 
